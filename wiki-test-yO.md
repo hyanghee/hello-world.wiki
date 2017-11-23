@@ -10,9 +10,14 @@ um....1
 um....2
 ### Header 3
 um.....3
+# oh!~this is a header
 
 blockquotes
 <um....>
+>blockquotes1
+> blockquotes2
+>. blockquotes3
+
 
 list
 *um
@@ -24,11 +29,19 @@ list
 -t1
 -t2
 -t3
+* re1
+* re2
++ ne1
++ ne2
+- me1
+- me2
 
 code blocks
     code death
 huahua
     code ggg
+    print(code blocks)
+
 
 
 horizontal rules
@@ -37,19 +50,21 @@ _um,,
 _ um,,
 -um...
 
+
 this is link !
 [Github](https://github.com)
+[NNaver](https://naver.com)
 
 emphasis
-<em>hum...
+<em>hum...this is em
 **my double emphasis text**
-<strong>um...........
+<strong>um...........this is strong
 
 code
 'myFunction'
 'um'
 
-Images
+Images oh awesome unicorn!
 ![myunicorn](https://github.com/unicorn.png)
 
 Automatic Links
