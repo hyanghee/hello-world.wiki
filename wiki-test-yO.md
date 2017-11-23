@@ -108,3 +108,7 @@ hum.......
 **this is um... em ?**
 
 <strong>haha this is strong!
+
+**so how about this
+
+*oh ho it is single em*
