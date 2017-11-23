@@ -100,3 +100,11 @@ hum.......
 ## header
 
 # hey header1
+
+# ohh! I know it2 about header hahahaha
+
+<em>this is em
+
+**this is um... em ?**
+
+<strong>haha this is strong!
